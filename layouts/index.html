@@ -1,0 +1,34 @@
+{{ define "main" }}
+  {{ $posts := where site.RegularPages "Section" "posts" }}
+  <section class="hero-section">
+    <div class="hero-copy">
+      <p class="eyebrow">Anthony Cavuoti</p>
+      <h1>Blog</h1>
+      <p class="lead">{{ site.Params.description }}</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#latest-posts">Latest posts</a>
+        <a class="button secondary" href="{{ site.Params.portfolioURL }}" target="_blank" rel="noopener noreferrer">Portfolio site</a>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <img src="{{ site.Params.avatar | relURL }}" alt="Anthony Cavuoti" width="437" height="475">
+    </div>
+  </section>
+
+  <section class="content-section" id="latest-posts">
+    <div class="section-heading">
+      <p class="eyebrow">Latest</p>
+      <h2>Posts</h2>
+    </div>
+
+    {{ if $posts }}
+      <div class="post-grid">
+        {{ range first 6 $posts.ByDate.Reverse }}
+          {{ partial "post-card.html" . }}
+        {{ end }}
+      </div>
+    {{ else }}
+      <p class="empty-state">No posts are published yet.</p>
+    {{ end }}
+  </section>
+{{ end }}

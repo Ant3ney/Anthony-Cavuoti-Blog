@@ -1,0 +1,28 @@
+{{ define "main" }}
+  <section class="page-hero">
+    <p class="eyebrow">{{ site.Title }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </section>
+
+  <section class="content-section compact">
+    {{ if .Pages }}
+      <div class="post-grid">
+        {{ range .Paginator.Pages }}
+          {{ if eq .Kind "term" }}
+            <article class="term-card">
+              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              <p>{{ len .Pages }} posts</p>
+            </article>
+          {{ else }}
+            {{ partial "post-card.html" . }}
+          {{ end }}
+        {{ end }}
+      </div>
+
+      {{ template "_internal/pagination.html" . }}
+    {{ else }}
+      <p class="empty-state">There is nothing published here yet.</p>
+    {{ end }}
+  </section>
+{{ end }}

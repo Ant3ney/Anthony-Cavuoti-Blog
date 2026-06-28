@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <section class="page-hero not-found">
+    <p class="eyebrow">404</p>
+    <h1>Page Not Found</h1>
+    <p class="lead">The page is not available in this Hugo blog.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="{{ site.Home.RelPermalink }}">Blog home</a>
+      <a class="button secondary" href="{{ "posts/" | relURL }}">Posts</a>
+    </div>
+  </section>
+{{ end }}

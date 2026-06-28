@@ -1,0 +1,6 @@
+.hugo_build.lock
+resources/_gen/
+public/
+.netlify/
+human_workspace/
+.DS_Store

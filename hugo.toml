@@ -1,0 +1,87 @@
+baseURL = "https://blog.anthonycavuoti.com/"
+languageCode = "en-us"
+title = "Anthony Cavuoti Blog"
+enableRobotsTXT = true
+summaryLength = 28
+
+[pagination]
+pagerSize = 9
+
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+[params]
+description = "Project notes, game development, automation, and web development writing from Anthony Cavuoti."
+author = "Anthony Cavuoti"
+email = "anthonycavuoti@gmail.com"
+logo = "assets/img/logo/logo.png"
+favicon = "assets/img/favicon.png"
+avatar = "assets/img/hero/me.png"
+portfolioURL = "https://anthonycavuoti.com/"
+resumeURL = "https://cdn.sanity.io/files/ld8etup6/production/516d5dae7e44e2ea76fcd78573e496289c7506c3.pdf"
+calendlyURL = "https://calendly.com/anthonycavuoti/scheduleinterview"
+githubURL = "https://github.com/Ant3ney"
+linkedinURL = "https://www.linkedin.com/in/anthony-cavuoti-developer"
+
+[menus]
+[[menus.main]]
+name = "Home"
+url = "/"
+weight = 10
+
+[[menus.main]]
+name = "Posts"
+pageRef = "/posts"
+weight = 20
+
+[[menus.main]]
+name = "Portfolio"
+url = "https://anthonycavuoti.com/"
+weight = 40
+
+[[menus.main]]
+name = "Resume"
+url = "https://cdn.sanity.io/files/ld8etup6/production/516d5dae7e44e2ea76fcd78573e496289c7506c3.pdf"
+weight = 50
+
+[[menus.main]]
+name = "Tags"
+pageRef = "/tags"
+weight = 30
+
+# Hidden until implemented:
+# [[menus.main]]
+# name = "Search"
+# pageRef = "/search"
+# weight = 60
+#
+# [[menus.main]]
+# name = "Newsletter"
+# pageRef = "/newsletter"
+# weight = 70
+
+[[menus.footer]]
+name = "Portfolio"
+url = "https://anthonycavuoti.com/"
+weight = 10
+
+[[menus.footer]]
+name = "GitHub"
+url = "https://github.com/Ant3ney"
+weight = 20
+
+[[menus.footer]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/anthony-cavuoti-developer"
+weight = 30
+
+[markup]
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+style = "dracula"
+lineNos = false
+noClasses = false

@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <a class="footer-brand" href="{{ site.Home.RelPermalink }}">
+        <img src="{{ site.Params.logo | relURL }}" alt="Anthony Cavuoti logo" width="42" height="42">
+        <span>{{ site.Title }}</span>
+      </a>
+      <p>Project notes, game development, automation, and web development writing.</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      {{ range site.Menus.footer }}
+        <a href="{{ .URL | relURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+      <a href="{{ "index.xml" | relURL }}">RSS</a>
+    </nav>
+
+    {{/* Hidden until implemented: newsletter signup, comments, and site search. See README.md. */}}
+  </div>
+</footer>

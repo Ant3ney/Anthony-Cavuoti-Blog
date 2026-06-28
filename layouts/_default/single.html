@@ -1,0 +1,31 @@
+{{ define "main" }}
+  {{ $image := .Params.image | default site.Params.defaultPostImage | default "" }}
+  <article class="article-shell">
+    <header class="article-header">
+      <a class="back-link" href="{{ "posts/" | relURL }}">All posts</a>
+      <div class="post-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ with .Params.categories }}
+          <span>{{ delimit . ", " }}</span>
+        {{ end }}
+      </div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+      {{ with $image }}
+        <img class="article-image" src="{{ . | relURL }}" alt="{{ $.Title }}">
+      {{ end }}
+    </header>
+
+    <div class="article-content">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.tags }}
+      <footer class="article-tags" aria-label="Post tags">
+        {{ range . }}
+          <a href="{{ printf "tags/%s/" (urlize .) | relURL }}">{{ . }}</a>
+        {{ end }}
+      </footer>
+    {{ end }}
+  </article>
+{{ end }}
