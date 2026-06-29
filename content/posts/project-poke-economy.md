@@ -1,6 +1,6 @@
 ---
 title: "Project Poke Economy"
-description: "A concept for a decentralized authenticity layer that gives Pokemon-style collecting and trading real proof, history, and reputation without depending on one fragile server."
+description: "A fan systems-design concept for a Pokemon-style collecting economy where rare creatures carry visible history, trust, and proof of earned progress."
 date: 2026-06-28T00:00:00-07:00
 draft: false
 author: "Anthony Cavuoti"
@@ -9,17 +9,47 @@ tags: ["game-design", "blockchain", "systems", "pokemon"]
 categories: ["Game Development"]
 ---
 
-Project Poke Economy is a thought experiment about something Pokemon-style games have never really solved: proving that a collection was earned.
+Project Poke Economy is a fan systems-design concept about something Pokemon-style games have never really solved: proving that a collection was earned.
 
 If someone has thirty rare legendary creatures, that can mean two very different things. Maybe they spent hours catching them, transferring them, resetting saves, and doing the grind again. Or maybe they used a cheat device and created the same collection in minutes.
 
 Both collections can look identical inside the game. The difference is the story behind them.
 
-Project Poke Economy is about preserving that story.
+Project Poke Economy is about preserving that story and making it useful in a real trading economy.
 
-It imagines a decentralized system where players can trade creatures, items, and account history while client software evaluates whether that history looks earned, botted, cheated, reversed, or trusted by outside communities. The goal is not to make cheating impossible. The goal is to make legitimacy visible.
+It imagines a decentralized system where players can trade creatures, items, and account history while client software evaluates whether that history looks earned, botted, cheated, reversed, or trusted by outside communities.
+
+The goal is not to make cheating impossible. The goal is to make legitimacy visible.
 
 This is a fan systems-design concept, not an official Pokemon, Nintendo, Game Freak, or The Pokemon Company project.
+
+## Purpose
+
+The purpose of Project Poke Economy is to give earned progress a durable record.
+
+In a normal save file, a rare creature is mostly just data. The file may tell you what the creature is, what level it has, what moves it knows, and who owns it. It usually does not prove the story behind it.
+
+Project Poke Economy tries to attach that story to the economy itself. A creature should carry evidence about where it came from, when it was caught, how it moved between players, which clients validated it, and which communities are willing to trust it.
+
+That makes the project less about owning a digital object and more about owning a history that other people can inspect.
+
+## Who It Is For
+
+The player audience is anyone who enjoys collecting, trading, and showing off rare creatures, but wants the effort behind those creatures to matter. The appeal is the feeling that a hard-earned collection has visible credibility.
+
+The developer audience is technical players who want to build the software needed for that economy to exist. They might make clients, validators, marketplaces, asset packs, servers, protocol branches, or community trust layers.
+
+The community audience is the group around the game: trading sites, tournament organizers, validator groups, YouTubers, and players who decide which histories count as canon. Those groups should be able to publish their own trust signals without owning the entire system.
+
+## The Intended Experience
+
+A player would start by choosing a protocol provider or community. Different providers could have different maps, rules, economies, art packs, and trust standards.
+
+After installing a client and connecting the required account or wallet, the player would begin a familiar Pokemon-style adventure. They explore, catch creatures, earn items, trade, and save progress. In the background, the client records evidence of what happened.
+
+When that player later visits a marketplace, a listing should show more than stats and price. It should show whether the creature appears earned, whether the history has suspicious gaps, which validators trust it, and whether there are repentance entries or other context that affects confidence.
+
+The desired experience is still a creature-collecting game first. The proof layer should support the fantasy, not bury the player in technical details.
 
 ## The Core Problem
 
